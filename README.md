@@ -137,7 +137,7 @@ You can use the **1-Click Multi-Role Switcher** banner at the very top of the we
 
 | Role | Email | Password | Primary Terminal / Access |
 |---|---|---|---|
-| **Administrator** | `admin@sroms.com` | `admin123` | Full Admin Analytics, Menu Control, Sales Reports, Staff |
+
 | **Waiter** | `waiter@sroms.com` | `waiter123` | Waiter POS, Seat Assignment, Course Firing, Floor Tables |
 | **Kitchen Chef** | `kitchen@sroms.com` | `kitchen123` | Kitchen Display System (KDS), Station Filters, Timers |
 | **Cashier** | `cashier@sroms.com` | `cashier123` | Cashier Billing Queue, Settlement, Tax Invoices |
