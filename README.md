@@ -136,8 +136,6 @@ Accessible at `http://localhost:3000` (proxied to backend on port 5000).
 You can use the **1-Click Multi-Role Switcher** banner at the very top of the webpage to instantly test every single role, or sign in using:
 
 | Role | Email | Password | Primary Terminal / Access |
-|---|---|---|---|
-
 | **Waiter** | `waiter@sroms.com` | `waiter123` | Waiter POS, Seat Assignment, Course Firing, Floor Tables |
 | **Kitchen Chef** | `kitchen@sroms.com` | `kitchen123` | Kitchen Display System (KDS), Station Filters, Timers |
 | **Cashier** | `cashier@sroms.com` | `cashier123` | Cashier Billing Queue, Settlement, Tax Invoices |
